@@ -1,0 +1,578 @@
+/* =========================================================
+   AUTH PAGES STYLES (register.html, login.html)
+   Structure:
+   1. Auth layout wrappers
+   2. Rewards pitch panel (register)
+   3. Form core & floating labels
+   4. Password field with eye toggle
+   5. Checkboxes
+   6. Validation states
+   7. Login card & social buttons
+   8. Responsive
+   ========================================================= */
+
+
+/* ---------- 1. AUTH LAYOUT ---------- */
+.auth {
+    min-height: calc(100vh - 78px);
+    background-color: var(--color-surface);
+}
+
+.auth__split {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    min-height: calc(100vh - 78px);
+}
+
+
+/* ---------- 2. REWARDS PITCH PANEL ---------- */
+.auth__pitch {
+    background: linear-gradient(160deg, var(--color-primary) 0%, var(--color-primary-deep) 100%);
+    color: var(--color-white);
+    padding: var(--space-12) var(--space-8);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.auth__pitch::before {
+    content: '';
+    position: absolute;
+    top: -120px;
+    right: -120px;
+    width: 340px;
+    height: 340px;
+    border: 2px solid rgba(255, 255, 255, 0.08);
+    border-radius: 50%;
+}
+
+.auth__pitch::after {
+    content: '';
+    position: absolute;
+    bottom: -80px;
+    left: -60px;
+    width: 240px;
+    height: 240px;
+    border: 2px solid rgba(255, 255, 255, 0.06);
+    border-radius: 50%;
+}
+
+.auth__pitch-inner {
+    position: relative;
+    z-index: 1;
+    max-width: 480px;
+}
+
+.auth__eyebrow {
+    display: inline-block;
+    font-size: 12px;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, 0.7);
+    margin-bottom: var(--space-2);
+}
+
+.auth__pitch h1 {
+    color: var(--color-white);
+    font-size: 44px;
+    line-height: 1.1;
+    margin-bottom: var(--space-3);
+}
+
+.auth__pitch h1 span {
+    font-style: italic;
+    color: #FFD27A;
+}
+
+.auth__pitch-lead {
+    color: rgba(255, 255, 255, 0.85);
+    margin-bottom: var(--space-6);
+    font-size: 16px;
+}
+
+.auth__benefits {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-3);
+}
+
+.auth__benefit {
+    display: flex;
+    gap: var(--space-2);
+    align-items: flex-start;
+}
+
+.auth__benefit-icon {
+    width: 44px;
+    height: 44px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    background-color: rgba(255, 255, 255, 0.12);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.auth__benefit-icon svg {
+    width: 22px;
+    height: 22px;
+    color: #FFD27A;
+}
+
+.auth__benefit-title {
+    font-weight: 600;
+    color: var(--color-white);
+    margin-bottom: 2px;
+}
+
+.auth__benefit-desc {
+    font-size: 14px;
+    color: rgba(255, 255, 255, 0.75);
+}
+
+
+/* ---------- 3. FORM CORE & FLOATING LABELS ---------- */
+.auth__panel {
+    background-color: var(--color-white);
+    padding: var(--space-8) var(--space-8);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.auth__form-wrapper {
+    max-width: 460px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+.auth__form-header {
+    margin-bottom: var(--space-4);
+}
+
+.auth__form-header h2 {
+    font-size: 32px;
+    margin-bottom: 6px;
+    color: var(--color-primary-deep);
+}
+
+.auth__form-header p {
+    color: var(--color-text-muted);
+    font-size: 15px;
+}
+
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-2);
+}
+
+.form__row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-2);
+}
+
+.form__group {
+    position: relative;
+}
+
+.form__label {
+    position: absolute;
+    top: 50%;
+    left: 16px;
+    transform: translateY(-50%);
+    font-size: 15px;
+    color: var(--color-text-muted);
+    background-color: var(--color-white);
+    padding: 0 6px;
+    pointer-events: none;
+    transition: top var(--transition), font-size var(--transition), color var(--transition);
+}
+
+.form__input {
+    width: 100%;
+    padding: 16px 16px;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-card);
+    font-size: 15px;
+    font-family: inherit;
+    background-color: var(--color-white);
+    color: var(--color-text);
+    outline: none;
+    transition: border-color var(--transition), box-shadow var(--transition);
+}
+
+.form__input::placeholder {
+    color: transparent;
+}
+
+.form__group:focus-within .form__label,
+.form__input:not(:placeholder-shown) + .form__label {
+    top: 0;
+    font-size: 12px;
+    color: var(--color-primary);
+    font-weight: 500;
+}
+
+.form__input:focus {
+    border-color: var(--color-primary);
+    box-shadow: 0 0 0 4px rgba(0, 98, 65, 0.1);
+}
+
+/* Date inputs always show a format placeholder — keep label floated */
+.form__input[type="date"] + .form__label {
+    top: 0;
+    font-size: 12px;
+    color: var(--color-primary);
+    font-weight: 500;
+}
+
+.form__hint {
+    display: block;
+    font-size: 12px;
+    color: var(--color-text-muted);
+    margin-top: 6px;
+    padding-left: 4px;
+}
+
+
+/* ---------- 4. PASSWORD FIELD WITH EYE TOGGLE ---------- */
+.form__group--password .form__input {
+    padding-right: 50px;
+}
+
+.form__password-toggle {
+    position: absolute;
+    top: 50%;
+    right: 12px;
+    transform: translateY(-50%);
+    padding: 8px;
+    color: var(--color-text-muted);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: color var(--transition);
+}
+
+.form__password-toggle:hover {
+    color: var(--color-primary);
+}
+
+.form__password-toggle svg {
+    width: 20px;
+    height: 20px;
+}
+
+.form__password-toggle .icon-hidden { display: none; }
+.form__password-toggle--showing .icon-shown { display: none; }
+.form__password-toggle--showing .icon-hidden { display: block; }
+
+
+/* Phone field with +998 prefix */
+.form__group--phone .form__input {
+    padding-left: 70px;
+}
+
+.form__phone-prefix {
+    position: absolute;
+    top: 50%;
+    left: 16px;
+    transform: translateY(-50%);
+    color: var(--color-text);
+    font-weight: 500;
+    font-size: 15px;
+    pointer-events: none;
+}
+
+/* Phone's label starts positioned past the prefix, then floats up normally */
+.form__group--phone .form__label {
+    left: 70px;
+}
+
+.form__group--phone:focus-within .form__label,
+.form__group--phone .form__input:not(:placeholder-shown) + .form__label {
+    left: 16px;
+}
+
+
+/* ---------- 5. CHECKBOXES ---------- */
+.form__checkbox {
+    display: flex;
+    gap: 10px;
+    align-items: flex-start;
+    cursor: pointer;
+    font-size: 14px;
+    color: var(--color-text-muted);
+    line-height: 1.5;
+}
+
+.form__checkbox input {
+    appearance: none;
+    -webkit-appearance: none;
+    width: 20px;
+    height: 20px;
+    flex-shrink: 0;
+    border: 2px solid var(--color-border);
+    border-radius: 4px;
+    margin-top: 2px;
+    cursor: pointer;
+    position: relative;
+    transition: border-color var(--transition), background-color var(--transition);
+}
+
+.form__checkbox input:checked {
+    background-color: var(--color-primary);
+    border-color: var(--color-primary);
+}
+
+.form__checkbox input:checked::after {
+    content: '';
+    position: absolute;
+    top: 2px;
+    left: 5px;
+    width: 6px;
+    height: 10px;
+    border: solid var(--color-white);
+    border-width: 0 2px 2px 0;
+    transform: rotate(45deg);
+}
+
+.form__checkbox a {
+    color: var(--color-primary);
+    text-decoration: underline;
+    text-underline-offset: 2px;
+}
+
+
+/* ---------- 6. VALIDATION STATES ---------- */
+.form__group--error .form__input {
+    border-color: var(--color-danger);
+}
+
+.form__group--error .form__input:focus {
+    box-shadow: 0 0 0 4px rgba(192, 57, 43, 0.1);
+}
+
+.form__group--error .form__label {
+    color: var(--color-danger);
+}
+
+.form__error {
+    display: none;
+    font-size: 12px;
+    color: var(--color-danger);
+    margin-top: 6px;
+    padding-left: 4px;
+}
+
+.form__group--error .form__error {
+    display: block;
+}
+
+.form__success {
+    display: none;
+    background-color: rgba(0, 98, 65, 0.08);
+    color: var(--color-primary);
+    padding: 12px 16px;
+    border-radius: var(--radius-card);
+    font-size: 14px;
+    text-align: center;
+    margin-top: var(--space-2);
+}
+
+.form__success--visible {
+    display: block;
+}
+
+
+.form__actions {
+    margin-top: var(--space-2);
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-2);
+}
+
+.form__footer {
+    text-align: center;
+    margin-top: var(--space-2);
+    font-size: 14px;
+    color: var(--color-text-muted);
+}
+
+.form__footer a {
+    color: var(--color-primary);
+    font-weight: 600;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+
+/* ---------- 7. LOGIN CARD & SOCIAL ---------- */
+.auth--centered {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: var(--space-8) var(--space-3);
+}
+
+.auth-card {
+    background-color: var(--color-white);
+    max-width: 480px;
+    width: 100%;
+    padding: var(--space-6) var(--space-6);
+    border-radius: 16px;
+    box-shadow: var(--shadow-card);
+}
+
+.auth-card__header {
+    text-align: center;
+    margin-bottom: var(--space-4);
+}
+
+.auth-card__header h1 {
+    font-size: 32px;
+    margin-bottom: 6px;
+    color: var(--color-primary-deep);
+}
+
+.auth-card__header p {
+    color: var(--color-text-muted);
+    font-size: 15px;
+}
+
+.form__row--inline {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.form__forgot {
+    font-size: 13px;
+    color: var(--color-primary);
+    font-weight: 500;
+    transition: color var(--transition);
+}
+
+.form__forgot:hover {
+    color: var(--color-primary-dark);
+    text-decoration: underline;
+}
+
+.auth-divider {
+    display: flex;
+    align-items: center;
+    gap: var(--space-2);
+    margin: var(--space-3) 0;
+    color: var(--color-text-muted);
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.15em;
+}
+
+.auth-divider::before,
+.auth-divider::after {
+    content: '';
+    flex: 1;
+    height: 1px;
+    background-color: var(--color-border);
+}
+
+.social-buttons {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+.social-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 12px 16px;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-card);
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--color-text);
+    background-color: var(--color-white);
+    transition: all var(--transition);
+}
+
+.social-btn:hover {
+    border-color: var(--color-primary);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.06);
+}
+
+.social-btn svg {
+    width: 18px;
+    height: 18px;
+}
+
+
+/* ---------- 8. RESPONSIVE ---------- */
+@media (max-width: 1024px) {
+    .auth__pitch {
+        padding: var(--space-8) var(--space-4);
+    }
+
+    .auth__panel {
+        padding: var(--space-6) var(--space-4);
+    }
+
+    .auth__pitch h1 {
+        font-size: 36px;
+    }
+}
+
+@media (max-width: 768px) {
+    .auth__split {
+        grid-template-columns: 1fr;
+    }
+
+    .auth__pitch {
+        padding: var(--space-6) var(--space-3);
+        min-height: 300px;
+    }
+
+    .auth__panel {
+        padding: var(--space-6) var(--space-3);
+    }
+
+    .auth__pitch-inner {
+        max-width: none;
+        text-align: center;
+        margin: 0 auto;
+    }
+
+    .auth__benefits {
+        max-width: 400px;
+        margin: 0 auto;
+        text-align: left;
+    }
+
+    .form__row {
+        grid-template-columns: 1fr;
+    }
+
+    .social-buttons {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 480px) {
+    .auth__pitch h1 {
+        font-size: 28px;
+    }
+
+    .auth-card {
+        padding: var(--space-4) var(--space-3);
+    }
+
+    .auth-card__header h1 {
+        font-size: 26px;
+    }
+}

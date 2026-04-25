@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Starbucks Premium Coffee — Tashkent</title>
+    <meta name="description" content="Starbucks Premium Coffee in Tashkent — explore our menu, locations and rewards.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="./css/menu.css">
+    <link rel="stylesheet" href="./css/auth.css">
+
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <div class="header__inner">
+            <a class="header__brand" href="index.html" aria-label="Starbucks home">
+                <img class="header__logo" src="images/logo.png" alt="Starbucks logo">
+                <div>
+                    <div class="header__title">Starbucks</div>
+                    <div class="header__subtitle">Premium Coffee</div>
+                </div>
+            </a>
+
+            <nav class="nav" aria-label="Main navigation">
+                <a class="nav__link nav__link--active" href="index.html">Home</a>
+                <a class="nav__link" href="menu.html">Menu</a>
+                <a class="nav__link" href="#about">About us</a>
+                <a class="nav__link" href="#drinks">Favourite</a>
+                <a class="nav__link header__cta btn--primary" href="login.html">Log in</a>
+            </nav>
+
+            <button class="burger" aria-label="Toggle menu">
+                <span class="burger__bar"></span>
+                <span class="burger__bar"></span>
+                <span class="burger__bar"></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- HERO -->
+        <section class="hero" id="home">
+            <div class="hero__inner">
+                <div class="hero__content">
+                    <span class="hero__eyebrow">Freshly brewed · since 1971</span>
+                    <h1 class="hero__title">
+                        Starbucks <span class="hero__title-accent">Premium</span><br>Coffee
+                    </h1>
+                    <p class="hero__description">
+                        Starbucks in <span class="hero__location">Tashkent</span> — it's a great day for coffee.
+                        Handcrafted beverages, ethically sourced beans, and a seat at the neighborhood table.
+                    </p>
+                    <div class="hero__actions">
+                        <a class="btn btn--primary" href="menu.html">Order now</a>
+                        <a class="btn btn--outline" href="#about">Our story</a>
+                    </div>
+                </div>
+
+                <div class="hero__visual" aria-hidden="true">
+                    <div class="coffee-scene">
+                        <div class="steam">
+                            <span class="steam__wisp steam__wisp--1"></span>
+                            <span class="steam__wisp steam__wisp--2"></span>
+                            <span class="steam__wisp steam__wisp--3"></span>
+                            <span class="steam__wisp steam__wisp--4"></span>
+                            <span class="steam__wisp steam__wisp--5"></span>
+                            <span class="steam__wisp steam__wisp--6"></span>
+                            <span class="steam__wisp steam__wisp--7"></span>
+                            <span class="steam__wisp steam__wisp--8"></span>
+                            <span class="steam__wisp steam__wisp--9"></span>
+                            <span class="steam__wisp steam__wisp--10"></span>
+                        </div>
+                        <div class="mug">
+                            <div class="mug__handle"></div>
+                            <div class="mug__body">
+                                <div class="mug__rim"></div>
+                                <div class="mug__liquid">
+                                    <div class="mug__crema"></div>
+                                </div>
+                                <img class="mug__logo" src="images/logo.png" alt="">
+                            </div>
+                        </div>
+                        <div class="saucer"></div>
+                    </div>
+                    <div class="hero__bean hero__bean--1"></div>
+                    <div class="hero__bean hero__bean--2"></div>
+                    <div class="hero__bean hero__bean--3"></div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- ABOUT -->
+        <section id="about">
+            <div class="about__banner">About us</div>
+
+            <div class="container">
+                <div class="about__grid">
+                    <div class="about__text">
+                        <h2>More ways to share in the success of our business</h2>
+                        <p>
+                            Starbucks introduces new ways for partners to share in the success
+                            of the company — part of our ongoing commitment to invest in our people
+                            and their journey. Benefits, growth opportunities, and the kind of
+                            support that meets partners where they are.
+                        </p>
+                        <a class="btn btn--primary"
+                            href="https://about.starbucks.com/stories/category/coffee-craft/coffee/" target="_blank"
+                            rel="noopener">
+                            Read the coffee story
+                        </a>
+                    </div>
+
+                    <div class="about__image">
+                        <img src="images/about-partners.jpg" alt="Starbucks partners smiling behind the counter">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- VALUES -->
+        <section class="section values">
+            <div class="container">
+                <h2 class="section__title">What we stand for</h2>
+                <p class="section__subtitle">
+                    Three promises we keep in every cup — from the first bean to the last sip.
+                </p>
+
+                <div class="values__grid">
+                    <article class="value-card">
+                        <div class="value-card__icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M12 2l2.39 7.37H22l-6.19 4.5L18.2 22 12 17.27 5.8 22l2.39-8.13L2 9.37h7.61z" />
+                            </svg>
+                        </div>
+                        <h3>Quality</h3>
+                        <p>Ethically sourced 100% arabica beans, roasted with precision and brewed with care.</p>
+                    </article>
+
+                    <article class="value-card">
+                        <div class="value-card__icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2" />
+                                <circle cx="9" cy="7" r="4" />
+                                <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
+                                <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+                            </svg>
+                        </div>
+                        <h3>Community</h3>
+                        <p>Every store is a third place — a space between home and work where neighbors belong.</p>
+                    </article>
+
+                    <article class="value-card">
+                        <div class="value-card__icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path
+                                    d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10z" />
+                                <path d="M2 21c0-3 1.85-5.36 5.08-6" />
+                            </svg>
+                        </div>
+                        <h3>Sustainability</h3>
+                        <p>Reusable mugs, recyclable cups, and a commitment to planet-positive choices every day.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- POPULAR DRINKS -->
+        <section class="section" id="drinks">
+            <div class="container">
+                <h2 class="section__title">Popular drinks</h2>
+                <p class="section__subtitle">Hand-picked favourites loved by our Tashkent regulars.</p>
+
+                <div class="drinks__grid">
+                    <article class="drink-card">
+                        <div class="drink-card__image">
+                            <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=500&q=60"
+                                alt="Caffe latte in a white cup">
+                        </div>
+                        <div class="drink-card__body">
+                            <div class="drink-card__name">Caffe Latte</div>
+                            <p class="drink-card__description">Espresso balanced with steamed milk and a velvety layer
+                                of foam.</p>
+                            <div class="drink-card__row">
+                                <div class="drink-card__price">38 000 so'm</div>
+                                <button class="drink-card__add">Add</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="drink-card">
+                        <div class="drink-card__image">
+                            <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=500&q=60"
+                                alt="Iced coffee in a tall glass">
+                        </div>
+                        <div class="drink-card__body">
+                            <div class="drink-card__name">Iced Americano</div>
+                            <p class="drink-card__description">Bold espresso shots poured over ice for a clean,
+                                refreshing coffee.</p>
+                            <div class="drink-card__row">
+                                <div class="drink-card__price">32 000 so'm</div>
+                                <button class="drink-card__add">Add</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="drink-card">
+                        <div class="drink-card__image">
+                            <img src="https://images.unsplash.com/photo-1572442388796-11668a67e53d?auto=format&fit=crop&w=500&q=60"
+                                alt="Caramel frappuccino topped with whipped cream">
+                        </div>
+                        <div class="drink-card__body">
+                            <div class="drink-card__name">Caramel Frappuccino</div>
+                            <p class="drink-card__description">Blended coffee, milk and buttery caramel — finished with
+                                whipped cream.</p>
+                            <div class="drink-card__row">
+                                <div class="drink-card__price">46 000 so'm</div>
+                                <button class="drink-card__add">Add</button>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="drink-card">
+                        <div class="drink-card__image">
+                            <img src="https://images.unsplash.com/photo-1541167760496-1628856ab772?auto=format&fit=crop&w=500&q=60"
+                                alt="Matcha latte with foam art">
+                        </div>
+                        <div class="drink-card__body">
+                            <div class="drink-card__name">Matcha Latte</div>
+                            <p class="drink-card__description">Smooth ceremonial-grade matcha whisked with steamed milk.
+                            </p>
+                            <div class="drink-card__row">
+                                <div class="drink-card__price">42 000 so'm</div>
+                                <button class="drink-card__add">Add</button>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- LOCATIONS -->
+        <section class="section locations">
+            <div class="container">
+                <h2 class="section__title">Locations in Tashkent</h2>
+                <p class="section__subtitle">Find your nearest Starbucks and drop by for a warm cup.</p>
+
+                <div class="locations__grid">
+                    <article class="location-card">
+                        <h3 class="location-card__name">Amir Temur</h3>
+                        <div class="location-card__row">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                                <circle cx="12" cy="10" r="3" />
+                            </svg>
+                            <span>12 Amir Temur Avenue, Mirzo-Ulugbek</span>
+                        </div>
+                        <div class="location-card__row">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <circle cx="12" cy="12" r="10" />
+                                <polyline points="12 6 12 12 16 14" />
+                            </svg>
+                            <span>Mon–Sun · 07:00 – 23:00</span>
+                        </div>
+                        <div class="location-card__row">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path
+                                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z" />
+                            </svg>
+                            <span>+998 71 200 12 12</span>
+                        </div>
+                    </article>
+
+                    <article class="location-card">
+                        <h3 class="location-card__name">Chilonzor</h3>
+                        <div class="location-card__row">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                                <circle cx="12" cy="10" r="3" />
+                            </svg>
+                            <span>56 Bunyodkor Street, Chilonzor district</span>
+                        </div>
+                        <div class="location-card__row">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <circle cx="12" cy="12" r="10" />
+                                <polyline points="12 6 12 12 16 14" />
+                            </svg>
+                            <span>Mon–Sun · 08:00 – 22:00</span>
+                        </div>
+                        <div class="location-card__row">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path
+                                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z" />
+                            </svg>
+                            <span>+998 71 200 13 13</span>
+                        </div>
+                    </article>
+
+                    <article class="location-card">
+                        <h3 class="location-card__name">Yunusabad</h3>
+                        <div class="location-card__row">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                                <circle cx="12" cy="10" r="3" />
+                            </svg>
+                            <span>8 Amir Temur Shoh ko'chasi, Yunusabad</span>
+                        </div>
+                        <div class="location-card__row">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <circle cx="12" cy="12" r="10" />
+                                <polyline points="12 6 12 12 16 14" />
+                            </svg>
+                            <span>Mon–Sun · 07:30 – 23:30</span>
+                        </div>
+                        <div class="location-card__row">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path
+                                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z" />
+                            </svg>
+                            <span>+998 71 200 14 14</span>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- NEWSLETTER -->
+        <section class="newsletter" id="newsletter">
+            <div class="newsletter__inner">
+                <h2>Stay in the loop</h2>
+                <p>New drinks, seasonal offers, and stories from our partners — straight to your inbox.</p>
+                <form class="newsletter__form" novalidate>
+                    <input class="newsletter__input" type="email" placeholder="your@email.com"
+                        aria-label="Email address" required>
+                    <button class="btn btn--light" type="submit">Subscribe</button>
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__grid">
+                <div>
+                    <div class="footer__brand">
+                        <img src="images/logo.png" alt="Starbucks logo">
+                        <div class="footer__brand-name">Starbucks</div>
+                    </div>
+                    <p class="footer__tagline">
+                        Brewing community, quality and sustainability — one cup at a time.
+                    </p>
+                </div>
+
+                <div>
+                    <div class="footer__heading">About</div>
+                    <ul class="footer__list">
+                        <li><a href="#about">Our story</a></li>
+                        <li><a href="#">Coffeehouse</a></li>
+                        <li><a href="#">Ethical sourcing</a></li>
+                        <li><a href="#">Sustainability</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <div class="footer__heading">Menu</div>
+                    <ul class="footer__list">
+                        <li><a href="menu.html">Hot coffee</a></li>
+                        <li><a href="menu.html">Cold coffee</a></li>
+                        <li><a href="menu.html">Tea</a></li>
+                        <li><a href="menu.html">Bakery</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <div class="footer__heading">Careers</div>
+                    <ul class="footer__list">
+                        <li><a href="#">Working here</a></li>
+                        <li><a href="#">Partners benefits</a></li>
+                        <li><a href="#">Open roles</a></li>
+                        <li><a href="#">Support</a></li>
+                    </ul>
+                    <div class="footer__heading" style="margin-top: 24px;">Social</div>
+                    <div class="footer__social">
+                        <a href="#" aria-label="Twitter">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <path
+                                    d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z" />
+                            </svg>
+                        </a>
+                        <a href="#" aria-label="Instagram">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <path
+                                    d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+                            </svg>
+                        </a>
+                        <a href="#" aria-label="Facebook">
+                            <svg viewBox="0 0 24 24" aria-hidden="true">
+                                <path
+                                    d="M9 8h-3v4h3v12h5v-12h3.642l.358-4h-4v-1.667c0-.955.192-1.333 1.115-1.333h2.885v-5h-3.808c-3.596 0-5.192 1.583-5.192 4.615v3.385z" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer__bottom">
+                © 2026 Starbucks Coffee Company. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+
+</body>
+
+</html>
